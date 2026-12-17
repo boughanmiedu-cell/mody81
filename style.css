@@ -690,6 +690,16 @@ body {
   margin-top: 18px;
 }
 
+.footer-credit {
+  text-align: center;
+  color: var(--black);
+  font-family: 'McLaren', 'IBM Plex Sans Arabic', sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.5px;
+  margin-top: 6px;
+  direction: ltr;
+}
+
 /* RESPONSIVE */
 @media (max-width: 900px) {
   .hero-layout,
